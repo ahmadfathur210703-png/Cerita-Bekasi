@@ -1,0 +1,175 @@
+{
+ "id": "kapal-kargo",
+ "doc": "cargo ship moored along the quay (long axis x), containers on deck",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    76,
+    7,
+    13
+   ],
+   "at": [
+    0,
+    3.5,
+    0
+   ],
+   "mat": {
+    "color": "#2c3844",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "round": 0.3
+  },
+  {
+   "shape": "box",
+   "size": [
+    76.2,
+    1.4,
+    13.2
+   ],
+   "at": [
+    0,
+    1.2,
+    0
+   ],
+   "mat": {
+    "color": "#6a2a1e",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   }
+  },
+  {
+   "shape": "box",
+   "size": [
+    11,
+    11,
+    12
+   ],
+   "at": [
+    -29,
+    12.5,
+    0
+   ],
+   "mat": {
+    "color": "#b9bdbf",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   }
+  },
+  {
+   "shape": "box",
+   "size": [
+    11.2,
+    1,
+    12.2
+   ],
+   "at": [
+    -29,
+    16.2,
+    0
+   ],
+   "mat": "glass"
+  },
+  {
+   "shape": "cyl",
+   "r": 1.6,
+   "h": 6,
+   "at": [
+    -32,
+    21,
+    0
+   ],
+   "mat": {
+    "color": "#8a3a22",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   }
+  },
+  {
+   "shape": "box",
+   "size": [
+    6,
+    2.6,
+    11
+   ],
+   "at": [
+    -15,
+    8.3,
+    0
+   ],
+   "mat": {
+    "color": "#9a4a24",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "repeat": {
+    "n": 7,
+    "step": [
+     7,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "shape": "box",
+   "size": [
+    6,
+    2.6,
+    11
+   ],
+   "at": [
+    -11.5,
+    10.9,
+    0
+   ],
+   "mat": {
+    "color": "#34536e",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "repeat": {
+    "n": 5,
+    "step": [
+     7,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "shape": "box",
+   "size": [
+    6,
+    2.6,
+    11
+   ],
+   "at": [
+    -8,
+    13.5,
+    0
+   ],
+   "mat": {
+    "color": "#6b7279",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "repeat": {
+    "n": 3,
+    "step": [
+     7,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

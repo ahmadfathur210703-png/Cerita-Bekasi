@@ -1,0 +1,120 @@
+{
+ "id": "siswa-duduk",
+ "doc": "stand-in: a seated student in a dark uniform, seen as a silhouette in the dark tribune",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.14,
+    0.36
+   ],
+   "at": [
+    0,
+    0.07,
+    0
+   ],
+   "mat": "fabric:#262b36",
+   "round": 0.05
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.3,
+    0.13,
+    0.42
+   ],
+   "at": [
+    0,
+    0.1,
+    0.36
+   ],
+   "mat": "fabric:#1f232c",
+   "round": 0.05
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.26,
+    0.44,
+    0.12
+   ],
+   "at": [
+    0,
+    -0.15,
+    0.56
+   ],
+   "mat": "fabric:#1f232c",
+   "round": 0.04
+  },
+  {
+   "shape": "capsule",
+   "r": 0.17,
+   "h": 0.28,
+   "at": [
+    0,
+    0.42,
+    -0.02
+   ],
+   "mat": "fabric:#2a303c",
+   "scale": [
+    1.05,
+    1,
+    0.75
+   ]
+  },
+  {
+   "shape": "capsule",
+   "r": 0.055,
+   "h": 0.3,
+   "at": [
+    0.2,
+    0.36,
+    0.06
+   ],
+   "rot": [
+    -25,
+    0,
+    0
+   ],
+   "mat": "fabric:#2a303c",
+   "mirror": "x"
+  },
+  {
+   "shape": "sphere",
+   "r": 0.11,
+   "at": [
+    0,
+    0.8,
+    0
+   ],
+   "mat": {
+    "color": "#5a4234",
+    "roughness": 0.7
+   },
+   "scale": [
+    0.9,
+    1.08,
+    0.95
+   ]
+  },
+  {
+   "shape": "sphere",
+   "r": 0.115,
+   "at": [
+    0,
+    0.84,
+    -0.025
+   ],
+   "mat": {
+    "color": "#121316",
+    "roughness": 0.9
+   },
+   "scale": [
+    0.95,
+    0.85,
+    0.95
+   ]
+  }
+ ]
+}

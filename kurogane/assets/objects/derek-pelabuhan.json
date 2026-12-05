@@ -1,0 +1,292 @@
+{
+ "id": "derek-pelabuhan",
+ "doc": "ship-to-shore gantry crane, rust orange, boom over the water (+z)",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1.2,
+    30,
+    1.2
+   ],
+   "at": [
+    -7,
+    15,
+    -6
+   ],
+   "mat": {
+    "color": "#a8502a",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "mirror": "x"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.2,
+    30,
+    1.2
+   ],
+   "at": [
+    -7,
+    15,
+    6
+   ],
+   "mat": {
+    "color": "#a8502a",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "mirror": "x"
+  },
+  {
+   "shape": "box",
+   "size": [
+    15.2,
+    1.4,
+    1.4
+   ],
+   "at": [
+    0,
+    12,
+    -6
+   ],
+   "mat": {
+    "color": "#a8502a",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "repeat": {
+    "n": 2,
+    "step": [
+     0,
+     0,
+     12
+    ]
+   }
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.4,
+    1.4,
+    13.2
+   ],
+   "at": [
+    -7,
+    12,
+    0
+   ],
+   "mat": {
+    "color": "#a8502a",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "mirror": "x"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.2,
+    2.2,
+    62
+   ],
+   "at": [
+    -3.5,
+    31,
+    8
+   ],
+   "mat": {
+    "color": "#b5562a",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "mirror": "x"
+  },
+  {
+   "shape": "box",
+   "size": [
+    9,
+    1.2,
+    1.2
+   ],
+   "at": [
+    0,
+    31,
+    -22
+   ],
+   "mat": {
+    "color": "#b5562a",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "repeat": {
+    "n": 5,
+    "step": [
+     0,
+     0,
+     12
+    ]
+   }
+  },
+  {
+   "shape": "rod",
+   "from": [
+    -3.5,
+    31,
+    -6
+   ],
+   "to": [
+    0,
+    44,
+    0
+   ],
+   "r": 0.45,
+   "mat": {
+    "color": "#a8502a",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "mirror": "x"
+  },
+  {
+   "shape": "rod",
+   "from": [
+    -3.5,
+    31,
+    6
+   ],
+   "to": [
+    0,
+    44,
+    0
+   ],
+   "r": 0.45,
+   "mat": {
+    "color": "#a8502a",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "mirror": "x"
+  },
+  {
+   "shape": "rod",
+   "from": [
+    0,
+    44,
+    0
+   ],
+   "to": [
+    0,
+    32,
+    36
+   ],
+   "r": 0.12,
+   "mat": "steel"
+  },
+  {
+   "shape": "rod",
+   "from": [
+    0,
+    44,
+    0
+   ],
+   "to": [
+    0,
+    32,
+    -20
+   ],
+   "r": 0.12,
+   "mat": "steel"
+  },
+  {
+   "shape": "box",
+   "size": [
+    3,
+    2.6,
+    3.4
+   ],
+   "at": [
+    0,
+    28.4,
+    14
+   ],
+   "mat": {
+    "color": "#3c4a58",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   }
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.4,
+    0.9,
+    0.1
+   ],
+   "at": [
+    0,
+    28.7,
+    15.72
+   ],
+   "mat": "glass"
+  },
+  {
+   "shape": "box",
+   "size": [
+    6,
+    3.5,
+    7
+   ],
+   "at": [
+    0,
+    33.5,
+    -18
+   ],
+   "mat": {
+    "color": "#59626c",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   }
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.2,
+    1.2,
+    2.2
+   ],
+   "at": [
+    -7,
+    0.6,
+    -6
+   ],
+   "mat": {
+    "color": "#2e3236",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   },
+   "mirror": "x",
+   "repeat": {
+    "n": 2,
+    "step": [
+     0,
+     0,
+     12
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1482 @@
+{
+ "id": "tetsuya",
+ "doc": "SMA Tetsuya on a foggy harbour: container stacks, gantry cranes, a cargo ship, the rusted school gate in a concrete wall; and the school's old dark gym hall with wooden bleachers and a hanging name board",
+ "times": [
+  "dawn",
+  "day",
+  "dusk"
+ ],
+ "fog": 0.45,
+ "ground": {
+  "size": 260,
+  "material": "concrete:#6a6f75",
+  "hills": 0
+ },
+ "paths": [
+  {
+   "id": "jalan",
+   "points": [
+    [
+     -120,
+     7
+    ],
+    [
+     120,
+     7
+    ]
+   ],
+   "width": 9,
+   "material": "asphalt"
+  },
+  {
+   "id": "halaman",
+   "points": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     -14
+    ]
+   ],
+   "width": 5,
+   "material": "concrete:#80858a"
+  }
+ ],
+ "buildings": [
+  {
+   "rect": [
+    -26,
+    -40,
+    26,
+    -18
+   ],
+   "height": 13,
+   "color": "#58616b",
+   "sign": "SMA TETSUYA",
+   "windows": true
+  },
+  {
+   "rect": [
+    -60,
+    -36,
+    -32,
+    -16
+   ],
+   "height": 9,
+   "color": "#4f5761",
+   "windows": true
+  },
+  {
+   "rect": [
+    32,
+    -38,
+    64,
+    -16
+   ],
+   "height": 10,
+   "color": "#4a525b",
+   "windows": true
+  },
+  {
+   "rect": [
+    -110,
+    13,
+    -62,
+    30
+   ],
+   "height": 14,
+   "color": "#5d5a56",
+   "sign": "GUDANG 7",
+   "windows": false
+  },
+  {
+   "rect": [
+    62,
+    13,
+    110,
+    30
+   ],
+   "height": 12,
+   "color": "#56595e",
+   "sign": "GUDANG 9",
+   "windows": false
+  },
+  {
+   "rect": [
+    66,
+    -70,
+    120,
+    -10
+   ],
+   "height": 16,
+   "color": "#4d545c",
+   "windows": true
+  },
+  {
+   "rect": [
+    -70,
+    -100,
+    70,
+    -60
+   ],
+   "height": 20,
+   "color": "#454c54",
+   "windows": true
+  },
+  {
+   "rect": [
+    -120,
+    -70,
+    -66,
+    -10
+   ],
+   "height": 15,
+   "color": "#50565d",
+   "windows": true
+  }
+ ],
+ "rooms": [
+  {
+   "id": "aula",
+   "rect": [
+    90,
+    -10,
+    110,
+    10
+   ],
+   "height": 8,
+   "floor": "planks:#6e4e34",
+   "walls": "concrete:#56606a",
+   "wainscot": "#2e353d",
+   "ceiling": "paint:#2a2f36",
+   "openings": [
+    {
+     "wall": "south",
+     "at": 100,
+     "type": "double-door",
+     "id": "pintu-aula"
+    },
+    {
+     "wall": "east",
+     "at": -6,
+     "type": "window",
+     "w": 3,
+     "h": 2.2,
+     "sill": 4.4
+    },
+    {
+     "wall": "east",
+     "at": -1,
+     "type": "window",
+     "w": 3,
+     "h": 2.2,
+     "sill": 4.4
+    },
+    {
+     "wall": "east",
+     "at": 4,
+     "type": "window",
+     "w": 3,
+     "h": 2.2,
+     "sill": 4.4
+    },
+    {
+     "wall": "west",
+     "at": -6,
+     "type": "window",
+     "w": 2.6,
+     "h": 1.8,
+     "sill": 4.8
+    },
+    {
+     "wall": "west",
+     "at": 0,
+     "type": "window",
+     "w": 2.6,
+     "h": 1.8,
+     "sill": 4.8
+    },
+    {
+     "wall": "west",
+     "at": 6,
+     "type": "window",
+     "w": 2.6,
+     "h": 1.8,
+     "sill": 4.8
+    }
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "use": "laut",
+   "id": "laut",
+   "at": [
+    0,
+    92
+   ]
+  },
+  {
+   "use": "kapal-kargo",
+   "id": "kapal",
+   "at": [
+    10,
+    66
+   ]
+  },
+  {
+   "use": "derek-pelabuhan",
+   "id": "derek-1",
+   "at": [
+    -34,
+    48
+   ]
+  },
+  {
+   "use": "derek-pelabuhan",
+   "id": "derek-2",
+   "at": [
+    0,
+    48
+   ]
+  },
+  {
+   "use": "derek-pelabuhan",
+   "id": "derek-3",
+   "at": [
+    34,
+    48
+   ]
+  },
+  {
+   "use": "bolder",
+   "at": [
+    -48,
+    56.3
+   ]
+  },
+  {
+   "use": "bolder",
+   "at": [
+    -20,
+    56.3
+   ]
+  },
+  {
+   "use": "bolder",
+   "at": [
+    -14,
+    56.3
+   ]
+  },
+  {
+   "use": "bolder",
+   "at": [
+    14,
+    56.3
+   ]
+  },
+  {
+   "use": "bolder",
+   "at": [
+    20,
+    56.3
+   ]
+  },
+  {
+   "use": "bolder",
+   "at": [
+    48,
+    56.3
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -46,
+    0,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-karat",
+   "at": [
+    -46,
+    2.6,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    -39.4,
+    0,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -32.8,
+    0,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    -26.199999999999996,
+    0,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -19.599999999999994,
+    0,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-karat",
+   "at": [
+    20.000000000000004,
+    0,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    20.000000000000004,
+    2.6,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    26.6,
+    0,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    26.6,
+    2.6,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-karat",
+   "at": [
+    33.2,
+    0,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    39.800000000000004,
+    0,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    39.800000000000004,
+    2.6,
+    20
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    -46,
+    0,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-karat",
+   "at": [
+    -39.4,
+    0,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    -39.4,
+    2.6,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    -32.8,
+    0,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-karat",
+   "at": [
+    -26.199999999999996,
+    0,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    -19.599999999999994,
+    0,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    20.000000000000004,
+    0,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    26.6,
+    0,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    26.6,
+    2.6,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    26.6,
+    5.2,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    33.2,
+    0,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    39.800000000000004,
+    0,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    39.800000000000004,
+    2.6,
+    23
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    -46,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -39.4,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    -32.8,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    -32.8,
+    2.6,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -26.199999999999996,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    -19.599999999999994,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -12.999999999999995,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    -6.399999999999995,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    -6.399999999999995,
+    2.6,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    0.20000000000000462,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-karat",
+   "at": [
+    0.20000000000000462,
+    2.6,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    6.800000000000004,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    6.800000000000004,
+    2.6,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    13.400000000000004,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    20.000000000000004,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    20.000000000000004,
+    2.6,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    26.6,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    33.2,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    33.2,
+    2.6,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    33.2,
+    5.2,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    39.800000000000004,
+    0,
+    32
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -46,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    -39.4,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    -39.4,
+    2.6,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -32.8,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    -26.199999999999996,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    -26.199999999999996,
+    2.6,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -26.199999999999996,
+    5.2,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -19.599999999999994,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    -12.999999999999995,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    -12.999999999999995,
+    2.6,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    -6.399999999999995,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    0.20000000000000462,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    0.20000000000000462,
+    2.6,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    6.800000000000004,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-karat",
+   "at": [
+    6.800000000000004,
+    2.6,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    13.400000000000004,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    13.400000000000004,
+    2.6,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    20.000000000000004,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    26.6,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-biru",
+   "at": [
+    33.2,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-merah",
+   "at": [
+    39.800000000000004,
+    0,
+    35
+   ]
+  },
+  {
+   "use": "kontainer-abu",
+   "at": [
+    39.800000000000004,
+    2.6,
+    35
+   ]
+  },
+  {
+   "use": "gerbang-sekolah",
+   "id": "gerbang",
+   "at": [
+    0,
+    0
+   ]
+  },
+  {
+   "use": "tribun",
+   "id": "tribun",
+   "at": [
+    91.7,
+    0
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    -5.95
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    -4.9
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    -3.85
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    -2.8000000000000003
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    -1.7500000000000004
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    -0.7000000000000005
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    1.3999999999999995
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    2.4499999999999997
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    3.4999999999999996
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    4.549999999999999
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    5.599999999999999
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.1,
+    0.9,
+    6.649999999999999
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    -5.25
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    -4.2
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    -3.1500000000000004
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    -2.1000000000000005
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    -1.0500000000000005
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    -4.440892098500626e-16
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    2.0999999999999996
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    3.1499999999999995
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    4.199999999999999
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    5.249999999999999
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    91.3,
+    1.35,
+    6.299999999999999
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    -5.95
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    -3.85
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    -2.8000000000000003
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    -1.7500000000000004
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    -0.7000000000000005
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    0.34999999999999953
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    1.3999999999999995
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    3.4999999999999996
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    4.549999999999999
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    5.599999999999999
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    90.5,
+    1.8,
+    6.649999999999999
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.9,
+    0.45,
+    -6.2
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.9,
+    0.45,
+    -5.2
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.9,
+    0.45,
+    5.3
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "siswa-duduk",
+   "at": [
+    92.9,
+    0.45,
+    6.3
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "use": "gantungan-rantai",
+   "id": "rantai",
+   "at": [
+    100,
+    4.2,
+    -6
+   ]
+  },
+  {
+   "use": "papan-shiba",
+   "id": "papan-shiba",
+   "at": [
+    100,
+    3.3,
+    -5.85
+   ]
+  },
+  {
+   "use": "rantai-tarik",
+   "id": "rantai-tarik",
+   "at": [
+    101.3,
+    1.26,
+    -5.79
+   ]
+  },
+  {
+   "use": "papan-kurogane",
+   "id": "papan-kurogane",
+   "at": [
+    100,
+    3.3,
+    -6.12
+   ],
+   "states": {
+    "visible": 0
+   }
+  },
+  {
+   "use": "papan-baru",
+   "id": "papan-baru",
+   "at": [
+    104.5,
+    -0.4
+   ],
+   "states": {
+    "visible": 0
+   }
+  }
+ ],
+ "lights": [
+  {
+   "type": "spot",
+   "id": "sinar-jendela",
+   "at": [
+    109.2,
+    6.2,
+    -1
+   ],
+   "target": [
+    101,
+    0,
+    -4.5
+   ],
+   "color": "#ffc48a",
+   "i": 0.9
+  },
+  {
+   "type": "tube",
+   "id": "lampu-rusak",
+   "at": [
+    100,
+    7.9,
+    3
+   ],
+   "color": "#a8c4e0",
+   "i": 0.6,
+   "flicker": true
+  },
+  {
+   "type": "bulb",
+   "id": "lampu-tribun",
+   "at": [
+    95.5,
+    5.5,
+    0
+   ],
+   "i": 0.9,
+   "color": "#ffb070"
+  },
+  {
+   "type": "bulb",
+   "id": "lampu-papan",
+   "at": [
+    100,
+    6.8,
+    -4.6
+   ],
+   "i": 0.8,
+   "color": "#ffc080"
+  },
+  {
+   "type": "tube",
+   "id": "lampu-pintu",
+   "at": [
+    100,
+    7.9,
+    8
+   ],
+   "color": "#9db8d8",
+   "i": 0.4
+  },
+  {
+   "type": "lamp-post",
+   "id": "lampu-jalan-1",
+   "at": [
+    -8,
+    0,
+    11.8
+   ]
+  },
+  {
+   "type": "lamp-post",
+   "id": "lampu-jalan-2",
+   "at": [
+    8,
+    0,
+    11.8
+   ]
+  },
+  {
+   "type": "lamp-post",
+   "id": "lampu-dermaga",
+   "at": [
+    -16,
+    0,
+    52
+   ]
+  },
+  {
+   "type": "lamp-post",
+   "id": "lampu-dermaga-2",
+   "at": [
+    18,
+    0,
+    52
+   ]
+  }
+ ],
+ "places": {
+  "pelabuhan": {
+   "doc": "the foggy harbour: cranes, container stacks, the ship, the road along the school wall",
+   "kind": "exterior",
+   "area": [
+    -60,
+    -12,
+    60,
+    58
+   ],
+   "view": "gerbang",
+   "ambience": "sea",
+   "surface": "stone",
+   "marks": {
+    "dermaga": {
+     "at": [
+      0,
+      44
+     ],
+     "yaw": 3.141592653589793,
+     "doc": "on the quay"
+    }
+   },
+   "establish": [
+    0,
+    3,
+    2,
+    34,
+    26,
+    0
+   ]
+  },
+  "gerbang": {
+   "doc": "in front of and just inside the rusted school gate",
+   "kind": "exterior",
+   "area": [
+    -14,
+    -14,
+    14,
+    16
+   ],
+   "view": "gerbang",
+   "ambience": "sea",
+   "surface": "stone",
+   "marks": {
+    "jalan": {
+     "at": [
+      0.3,
+      3.4
+     ],
+     "yaw": 3.141592653589793,
+     "doc": "on the road outside the gate, facing it"
+    },
+    "gerbang-dalam": {
+     "at": [
+      0.3,
+      0.3
+     ],
+     "yaw": 3.141592653589793,
+     "doc": "between the pillars"
+    },
+    "halaman": {
+     "at": [
+      0.3,
+      -2.7
+     ],
+     "yaw": 3.141592653589793,
+     "doc": "inside the school yard, facing the school"
+    }
+   }
+  },
+  "aula": {
+   "doc": "the dark old gym hall: bleachers with students along the west wall, the name board hanging on chains in the middle near the north end, broken high windows east",
+   "kind": "interior",
+   "rooms": [
+    "aula"
+   ],
+   "view": "papan-shiba",
+   "ambience": "hall",
+   "surface": "wood",
+   "marks": {
+    "masuk": {
+     "at": [
+      101.2,
+      3.2
+     ],
+     "yaw": 3.141592653589793,
+     "doc": "inside the hall, facing the board"
+    },
+    "bawah-papan": {
+     "at": [
+      101.55,
+      -4.9
+     ],
+     "yaw": 3.141592653589793,
+     "doc": "under the board, at the pull chain"
+    },
+    "ukir": {
+     "at": [
+      104.5,
+      0.75
+     ],
+     "yaw": 3.141592653589793,
+     "doc": "kneeling at the new board on the floor"
+    },
+    "siswa-1": {
+     "at": [
+      92.95,
+      1
+     ],
+     "yaw": 1.5707963267948966,
+     "seat": 0.45,
+     "doc": "front row of the bleachers"
+    },
+    "siswa-2": {
+     "at": [
+      92.95,
+      -2.4
+     ],
+     "yaw": 1.5707963267948966,
+     "seat": 0.45,
+     "doc": "front row of the bleachers"
+    }
+   }
+  }
+ }
+}

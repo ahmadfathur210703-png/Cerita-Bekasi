@@ -1,0 +1,39 @@
+{
+ "id": "bolder",
+ "doc": "mooring bollard",
+ "parts": [
+  {
+   "shape": "cyl",
+   "r": 0.22,
+   "r2": 0.28,
+   "h": 0.6,
+   "at": [
+    0,
+    0.3,
+    0
+   ],
+   "mat": {
+    "color": "#2e3236",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   }
+  },
+  {
+   "shape": "cyl",
+   "r": 0.3,
+   "h": 0.08,
+   "at": [
+    0,
+    0.64,
+    0
+   ],
+   "mat": {
+    "color": "#2e3236",
+    "roughness": 0.85,
+    "metal": 0.35,
+    "texture": "noise"
+   }
+  }
+ ]
+}
