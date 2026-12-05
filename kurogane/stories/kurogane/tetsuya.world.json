@@ -4,9 +4,11 @@
  "times": [
   "dawn",
   "day",
-  "dusk"
+  "dusk",
+  "night"
  ],
  "fog": 0.45,
+ "ambient": "#b8c6dc",
  "ground": {
   "size": 260,
   "material": "concrete:#6a6f75",
@@ -54,8 +56,7 @@
    ],
    "height": 13,
    "color": "#58616b",
-   "sign": "SMA TETSUYA",
-   "windows": true
+   "windows": false
   },
   {
    "rect": [
@@ -66,7 +67,7 @@
    ],
    "height": 9,
    "color": "#4f5761",
-   "windows": true
+   "windows": false
   },
   {
    "rect": [
@@ -77,7 +78,7 @@
    ],
    "height": 10,
    "color": "#4a525b",
-   "windows": true
+   "windows": false
   },
   {
    "rect": [
@@ -112,7 +113,7 @@
    ],
    "height": 16,
    "color": "#4d545c",
-   "windows": true
+   "windows": false
   },
   {
    "rect": [
@@ -123,7 +124,7 @@
    ],
    "height": 20,
    "color": "#454c54",
-   "windows": true
+   "windows": false
   },
   {
    "rect": [
@@ -134,7 +135,7 @@
    ],
    "height": 15,
    "color": "#50565d",
-   "windows": true
+   "windows": false
   }
  ],
  "rooms": [
@@ -147,10 +148,10 @@
     10
    ],
    "height": 8,
-   "floor": "planks:#6e4e34",
-   "walls": "concrete:#56606a",
-   "wainscot": "#2e353d",
-   "ceiling": "paint:#2a2f36",
+   "floor": "planks:#8a6444",
+   "walls": "concrete:#a2acb6",
+   "wainscot": "#4e5a66",
+   "ceiling": "paint:#6a737e",
    "openings": [
     {
      "wall": "south",
@@ -1264,12 +1265,12 @@
     -1
    ],
    "target": [
-    101,
+    102,
     0,
-    -4.5
+    -2
    ],
    "color": "#ffc48a",
-   "i": 0.9
+   "i": 1.4
   },
   {
    "type": "tube",
@@ -1280,18 +1281,28 @@
     3
    ],
    "color": "#a8c4e0",
-   "i": 0.6,
-   "flicker": true
+   "i": 1.8
+  },
+  {
+   "type": "panel",
+   "id": "lampu-atap",
+   "at": [
+    102,
+    7.9,
+    -1.5
+   ],
+   "color": "#b8cce4",
+   "i": 1.3
   },
   {
    "type": "bulb",
    "id": "lampu-tribun",
    "at": [
-    95.5,
-    5.5,
-    0
+    94.2,
+    4.3,
+    -0.4
    ],
-   "i": 0.9,
+   "i": 2.8,
    "color": "#ffb070"
   },
   {
@@ -1302,19 +1313,19 @@
     6.8,
     -4.6
    ],
-   "i": 0.8,
+   "i": 1.7,
    "color": "#ffc080"
   },
   {
-   "type": "tube",
-   "id": "lampu-pintu",
+   "type": "bulb",
+   "id": "lampu-ukir",
    "at": [
-    100,
-    7.9,
-    8
+    104.5,
+    5.2,
+    1.2
    ],
-   "color": "#9db8d8",
-   "i": 0.4
+   "i": 1.8,
+   "color": "#ffb878"
   },
   {
    "type": "lamp-post",
